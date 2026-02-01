@@ -1,0 +1,13 @@
+first start the server:
+pm2 start ecosystem.config.js
+
+then run two terminals:
+on first do this
+cd /home/ec2-user/streamlit-dashboard
+export EC2_PUBLIC_IP="52.65.110.18"
+streamlit run app.py --server.port 8501 --server.address 0.0.0.0
+
+on second do this
+cd /home/ec2-user/streamlit-dashboard
+export EC2_PUBLIC_IP="52.65.110.18"
+streamlit run historical_app.py --server.port 8502 --server.address 0.0.0.0

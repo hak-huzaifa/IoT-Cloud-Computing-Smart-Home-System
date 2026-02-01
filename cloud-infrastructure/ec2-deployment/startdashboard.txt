@@ -1,0 +1,16 @@
+# Start with PM2
+pm2 start server.js --name "sensor-dashboard"
+
+# Make PM2 start on boot
+pm2 startup
+pm2 save
+
+# Check status
+pm2 status
+
+
+ACCESS DASHBOARD
+http://YOUR_EC2_PUBLIC_IP:3000
+
+IN MY CASE IT IS
+http://54.206.19.215:3000

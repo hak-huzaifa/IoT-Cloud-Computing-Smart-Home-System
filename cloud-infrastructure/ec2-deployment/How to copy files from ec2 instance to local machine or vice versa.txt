@@ -1,0 +1,24 @@
+1. Copy server.js:
+scp -i "dashboard-key.pem" ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard/server.js ./
+
+2. Copy dashboard.js:
+scp -i "dashboard-key.pem" ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard/public/dashboard.js ./
+
+3. Copy dashboard.html:
+scp -i "dashboard-key.pem" ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard/public/dashboard.html ./
+
+One Command to Copy All Three:
+scp -i "dashboard-key.pem" ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard/\{server.js,public/dashboard.js,public/dashboard.html\} ./
+
+Copy Entire Project Folder:
+scp -r -i "dashboard-key.pem" ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard ./
+
+Copy from local machine to ec2
+Copy server.js back
+scp -i "dashboard-key.pem" server.js ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard/
+
+Copy dashboard.js back
+scp -i "dashboard-key.pem" dashboard.js ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard/public/
+
+Copy dashboard.html back
+scp -i "dashboard-key.pem" dashboard.html ec2-user@ec2-54-206-19-215.ap-southeast-2.compute.amazonaws.com:~/sensor-dashboard/public/

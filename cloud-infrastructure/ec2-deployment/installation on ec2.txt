@@ -1,0 +1,22 @@
+# Go back to home directory
+cd ~
+
+# 1. Update system
+sudo yum update -y
+
+# 2. Install Node.js 20 (this includes npm)
+curl -fsSL https://rpm.nodesource.com/setup_20.x | sudo bash -
+sudo yum install -y nodejs
+
+# 3. Install PM2
+sudo npm install -g pm2
+
+# 4. Verify installations
+node --version
+npm --version
+pm2 --version
+
+then
+cd ~/sensor-dashboard
+npm init -y
+npm install express @aws-sdk/client-s3 cors
